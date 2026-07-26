@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: PluralsightJavaSe
+
+server:
+  port: 80
