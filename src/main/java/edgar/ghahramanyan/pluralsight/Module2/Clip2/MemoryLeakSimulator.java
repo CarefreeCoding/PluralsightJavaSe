@@ -37,7 +37,7 @@ public class MemoryLeakSimulator {
 class SharedResource {
 
     /**
-     * This is the exact line of code your script highlights at the end of the demo.
+     * This is the exact line of code.
      * Because it is a class-level variable on an active object, the JVM considers
      * it a GC Root, meaning this memory can never be garbage collected.
      */
