@@ -5,9 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class PluralsightJavaSeApplication {
-
     public static void main(String[] args) {
         SpringApplication.run(PluralsightJavaSeApplication.class, args);
     }
-
 }

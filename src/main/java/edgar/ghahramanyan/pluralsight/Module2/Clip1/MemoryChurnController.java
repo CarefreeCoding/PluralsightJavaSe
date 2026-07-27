@@ -7,7 +7,6 @@ import java.util.*;
 
 @RestController
 public class MemoryChurnController {
-
     /**
      * This endpoint intentionally generates short-lived objects to trigger
      * garbage collection pauses for the Module 1 GC Logs demo.

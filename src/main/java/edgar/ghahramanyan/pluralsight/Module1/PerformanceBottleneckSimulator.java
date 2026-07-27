@@ -27,7 +27,7 @@ public class PerformanceBottleneckSimulator {
 }
 
 /**
- * This class represents the flawed business logic you will refactor in Step 4.
+ * This class represents the flawed business logic you will refactor.
  */
 class SharedResource {
     private long sharedCounter = 0;
@@ -36,8 +36,6 @@ class SharedResource {
     private List<byte[]> garbageList = new ArrayList<>();
 
     // =====================================================================
-    // DEMO STEP 4 TARGET:
-    // This is the method you will show in your IDE.
     // The flaw is that the ENTIRE method is synchronized, even the parts
     // that don't need to be. This forces threads to wait in line (Blocked)
     // while the current thread does expensive, non-critical math.
@@ -58,7 +56,7 @@ class SharedResource {
      * In JMC's "Method Profiling" view, this will show up as your #1 Hot Method.
      */
     private void generateCpuAndMemoryLoad() {
-        // 1. Generate Garbage to create GC Pauses (For Clip 2 Demo)
+        // 1. Generate Garbage to create GC Pauses
         // Allocate 2MB chunks and hold them to force a measurable >0ms GC pause
         garbageList.add(new byte[2 * 1024 * 1024]);
         if (garbageList.size() > 500) {
@@ -66,7 +64,7 @@ class SharedResource {
             garbageList.clear();
         }
 
-        // 2. Burn CPU cycles so it appears as a Hot Method (For Clip 3 Demo)
+        // 2. Burn CPU cycles so it appears as a Hot Method
         double result = 0;
         for (int i = 0; i < 15000; i++) {
             result += Math.tan(Math.random()) * Math.atan(Math.random());
