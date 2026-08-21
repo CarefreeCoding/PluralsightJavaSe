@@ -10,12 +10,12 @@
 
     <!-- Appender 2: Structured JSON Logging -->
     <appender name="JSON_CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
-        <encoder class="net.logstash.logback.encoder.LogstashEncoder" />
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder"/>
     </appender>
 
     <root level="INFO">
-        <appender-ref ref="STANDARD_CONSOLE" />
-        <!-- <appender-ref ref="JSON_CONSOLE" /> -->
+        <appender-ref ref="STANDARD_CONSOLE"/>
+        <appender-ref ref="JSON_CONSOLE"/>
     </root>
 
 </configuration>
